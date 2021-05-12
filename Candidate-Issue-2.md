@@ -7,7 +7,7 @@ The shoppizer frontend at the moment has an unintended bug which is that the end
 
 ![](https://media.discordapp.net/attachments/840574672998891524/842044762458554438/issue1Diagram.png)
 
-### Before the fix
+## Before the fix
 
 
 ## After The fix
