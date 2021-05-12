@@ -9,7 +9,7 @@ The shoppizer frontend at the moment has an unintended bug which is that the end
 
 Fig.1 Activity diagram of the intended flow
 
-### Before the fix
+## Before the fix
 
 ![issue felippe](https://files.slack.com/files-pri/T01B4RL4YUV-F021NSGFJQK/issuefelippe.gif)
 
