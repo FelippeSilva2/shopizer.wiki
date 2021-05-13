@@ -8,5 +8,7 @@ Session Team D:
 Index:
 
 [Candidate Issue 1](https://github.com/FelippeSilva2/shopizer/wiki/Candidate-Issue-1)
+
 [Candidate Issue 2](https://github.com/FelippeSilva2/shopizer/wiki/Candidate-Issue-2)
+
 [Maintainability Status](https://github.com/FelippeSilva2/shopizer/wiki/Maintainability-Status)
