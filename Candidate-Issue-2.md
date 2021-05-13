@@ -9,8 +9,11 @@ The shoppizer frontend at the moment has an unintended bug which is that the end
 
 ## Before the fix
 
+![](https://github.com/TheFlipingNinja/submissionces/blob/main/issuepedro.gif)
 
 ## After The fix
+
+![](https://github.com/TheFlipingNinja/submissionces/blob/main/issuepedrofixed.gif)
 
 ## Problems found and the final design of the fix
 During the fix of this issue, we tried to find the source of the problem first of all we tried to find the controller for the jsp view we found out the problem was not a redirect there but an hardcoded value in the jsp file that would always redirect the user to the main page of the shopizzer instance.
