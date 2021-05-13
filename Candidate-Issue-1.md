@@ -11,7 +11,7 @@ Fig.1 Activity diagram of the intended flow
 
 ## Before the fix
 
-![issue felippe](https://media.discordapp.net/attachments/840574672998891524/842052448465584168/unknown.png)
+![issue felippe](https://cdn.discordapp.com/attachments/840574672998891524/842349589633564702/ezgif.com-gif-maker.gif)
 
 ## After The fix
 
