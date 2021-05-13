@@ -25,4 +25,4 @@ This issue was pretty simple to fix, we just needed to first verify if the user 
 Fig.2 The developers did not do any kind of verificationin the file **ShoppingOrderController.java**
 
 
-The Pull request can be found at [#1](https://github.com/sadra-fa/shopizer/pull/1)
+The Pull request can be found at [#588](https://github.com/shopizer-ecommerce/shopizer/pull/588)
