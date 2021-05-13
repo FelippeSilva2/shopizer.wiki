@@ -1,9 +1,12 @@
 Here's the homepage of our school work for the class of Software Evolution and Compreension
 
 Session Team D: 
- Felippe Silva
- Pedro Almeida
- Sadra Farshid
+
+> Felippe Silva
+
+>  Pedro Almeida
+
+>  Sadra Farshid
 
 Index:
 
