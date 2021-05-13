@@ -1,7 +1,7 @@
 | Work to be done      | Effort     | Reasoning| 
 | :------------- | :----------: | :----------: |
 | Add feature| B | The project is modular at his base and as already the necessary components to improve upon |
-|Fix Bug| B | The project is full of smaller bugs to be fixed and their mostly easy and quick to fix |
+|Fix Bug| B | The project as a good quantity of smaller bugs to be fixed and their mostly easy and quick to fix |
 
 
 
