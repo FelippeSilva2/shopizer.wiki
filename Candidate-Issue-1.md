@@ -16,7 +16,7 @@ Fig.1 Activity diagram of the intended flow
 ## After The fix
 
 
-![issue felippe fixed](https://files.slack.com/files-pri/T01B4RL4YUV-F02218YQ06M/issuefelippefixed.gif)
+![issue felippe fixed](https://github.com/TheFlipingNinja/submissionces/blob/main/issuefelippefixed.gif)
 
 ## Problems found and the final design of the fix
 This issue was pretty simple to fix, we just needed to first verify if the user has already had any kind of shopping cart, block the user from access the checkout page if he didn't have one and redirect the user to the shopping cart page.
