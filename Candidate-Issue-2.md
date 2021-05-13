@@ -20,4 +20,4 @@ To fix the problem we needed to dynamicaly add to the href tag the current url o
 
 ![](https://media.discordapp.net/attachments/840574672998891524/842044765516464188/fix1.png)
 
-The Pull request can be found at [#2](https://github.com/sadra-fa/shopizer/pull/2)
+The Pull request can be found at [#589](https://github.com/shopizer-ecommerce/shopizer/pull/589)
